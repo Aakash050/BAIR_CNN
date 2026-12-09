@@ -1,0 +1,56 @@
+{
+  "experiment": "exp2_inference_time_action_sensitivity",
+  "smoke_test": false,
+  "clips": 100,
+  "split": "val",
+  "git_sha": "ea06fb57a1ac84ffe00da973b758fd0e3255b311",
+  "saved_run": "artifacts/bair_hf_aux1_v1/run_20261117T163624_197610Z",
+  "manifest_sha256": "4f5a0a961871b4df1fa7ce0d28d2eb9d434cd7f51a00ece6ab0f4e05253da94a",
+  "conditions": [
+    "aligned",
+    "zero",
+    "shuffled",
+    "shuffled_seed4621",
+    "shuffled_seed4622",
+    "shuffled_seed4623",
+    "shuffled_seed4624",
+    "shift_minus1",
+    "shift_plus1"
+  ],
+  "primary_derangement_seed": 4620,
+  "extra_derangement_seeds": [
+    4621,
+    4622,
+    4623,
+    4624
+  ],
+  "derangement_fixed_points": {
+    "4620": 0,
+    "4621": 0,
+    "4622": 0,
+    "4623": 0,
+    "4624": 0
+  },
+  "bootstrap": {
+    "seed": 4620,
+    "repetitions": 2000,
+    "unit": "clip"
+  },
+  "mean_per_step_l2_distance_from_aligned_standardized": {
+    "zero": 1.8629072904586792,
+    "shuffled": 2.670332670211792,
+    "shuffled_seed4621": 2.657865047454834,
+    "shuffled_seed4622": 2.6239495277404785,
+    "shuffled_seed4623": 2.6486756801605225,
+    "shuffled_seed4624": 2.646176338195801,
+    "shift_minus1": 1.264098048210144,
+    "shift_plus1": 1.2699940204620361
+  },
+  "persistence_max_abs_change": 0.0,
+  "note": "Inference-time perturbation of checkpoints trained with aligned actions; not a retrained no-action control. shift_minus1/shift_plus1 are exploratory, not preregistered.",
+  "implementation": "scripts/numpy_bair.py",
+  "device": "CPU (NumPy float32)",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "seconds": 119.9
+}
