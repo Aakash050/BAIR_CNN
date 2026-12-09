@@ -1,0 +1,13 @@
+{
+  "seed": 4620,
+  "condition": "noaction",
+  "state": "done",
+  "started": "2026-12-09 03:24:14",
+  "torch": "2.14.1+cu130",
+  "cuda": true,
+  "gpu": "Tesla T4",
+  "run_dir": "artifacts/bair_hf_aux1_v1/run_20261209T032416_433236Z",
+  "train_minutes": 24.5,
+  "minutes": 24.6,
+  "finished": "2026-12-09 03:48:49"
+}

@@ -1,0 +1,10 @@
+condition,reference,candidate,horizon,improvement_percent,ci_low,ci_high,point_estimate_meets_10_percent,clips
+aligned,persistence,model_a_single_step,5,-5.222966348113256,-59.64630805041485,21.57849562858123,False,8
+aligned,persistence,model_b_multi_step,5,33.17234186769821,-6.946402292447495,53.443404900707684,True,8
+aligned,model_a_single_step,model_b_multi_step,10,52.90555896285139,46.04676507853696,58.51600028517501,True,8
+zero,persistence,model_a_single_step,5,-36.86765895167039,-92.3388672266001,-4.403647225805637,False,8
+zero,persistence,model_b_multi_step,5,-8.295910583407263,-33.926142110132396,8.3001640442644,False,8
+zero,model_a_single_step,model_b_multi_step,10,34.49563161688389,29.2274173802918,40.861152757751164,True,8
+shuffled,persistence,model_a_single_step,5,-37.09140067797707,-107.65840060911168,-1.5941589309037492,False,8
+shuffled,persistence,model_b_multi_step,5,-25.030401248539903,-81.32645947215664,9.715584978701704,False,8
+shuffled,model_a_single_step,model_b_multi_step,10,26.076071438681225,21.49940115094046,31.148314604138278,True,8
