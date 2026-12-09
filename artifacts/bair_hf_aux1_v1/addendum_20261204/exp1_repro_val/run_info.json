@@ -1,0 +1,58 @@
+{
+  "experiment": "exp1_reproduce_saved_val",
+  "smoke_test": false,
+  "clips": 100,
+  "git_sha": "ea06fb57a1ac84ffe00da973b758fd0e3255b311",
+  "saved_run": "artifacts/bair_hf_aux1_v1/run_20261117T163624_197610Z",
+  "manifest_sha256": "4f5a0a961871b4df1fa7ce0d28d2eb9d434cd7f51a00ece6ab0f4e05253da94a",
+  "split_counts": {
+    "train": 900,
+    "test": 256,
+    "val": 100
+  },
+  "checkpoints": {
+    "model_a_single_step": {
+      "epoch": 2,
+      "val_h10_mse": 0.023991132974624633,
+      "loss_horizon": 1
+    },
+    "model_b_multi_step": {
+      "epoch": 8,
+      "val_h10_mse": 0.013005320951342582,
+      "loss_horizon": 5
+    }
+  },
+  "window_start": 0,
+  "context": 3,
+  "horizons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "action_convention": "actions[2:12] drive frame[2]->frame[3] ... frame[11]->frame[12]",
+  "implementation": "scripts/numpy_bair.py (NumPy float32 forward; SciPy uniform-filter SSIM)",
+  "device": "CPU (NumPy) \u2014 original evaluation: PyTorch 2.9.1 on Apple MPS",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "pandas": "3.0.5",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "checks": {
+    "model_a_single_step_h10_vs_checkpoint_val_h10": {
+      "checkpoint": 0.023991132974624633,
+      "numpy": 0.02399113364517689
+    },
+    "model_b_multi_step_h10_vs_checkpoint_val_h10": {
+      "checkpoint": 0.013005320951342582,
+      "numpy": 0.013005321193486453
+    }
+  },
+  "seconds": 13.1
+}
