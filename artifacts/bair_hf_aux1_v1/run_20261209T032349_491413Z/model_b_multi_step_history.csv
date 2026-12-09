@@ -1,0 +1,2 @@
+model,epoch,train_mse,val_h10_mse,updates,elapsed_seconds
+model_b_multi_step,1,0.0803579514225324,0.07592798948287964,3,0.32766276299992114
