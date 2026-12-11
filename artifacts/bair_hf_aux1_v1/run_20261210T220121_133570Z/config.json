@@ -1,0 +1,16 @@
+{
+  "seed": 4621,
+  "width": 32,
+  "batch_size": 32,
+  "epochs": 10,
+  "learning_rate": 0.001,
+  "train_horizon": 5,
+  "validation_horizon": 10,
+  "max_batches_per_epoch": null,
+  "gradient_clip": 1.0,
+  "manifest_sha256": "2063fe0cf860c5242d645e683cfc96e2389c421f59efc52273504fef31f5217c",
+  "camera": "image_aux1",
+  "torch_version": "2.9.1",
+  "device": "mps",
+  "action_condition": "scaled"
+}

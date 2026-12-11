@@ -1,0 +1,12 @@
+{
+  "seed": 4621,
+  "condition": "scaled",
+  "run_dir": "artifacts/bair_hf_aux1_v1/run_20261210T220121_133570Z",
+  "data": "/private/tmp/bair_experiments/scaled_data",
+  "validation_h10_mse": 0.010807203729636923,
+  "rule": "Lowest Model B validation h10 MSE among aligned baseline, SSIM loss and expanded data; seed 4621.",
+  "checkpoint_sha256": {
+    "model_a_single_step": "51c9f1349604065dd164ba8b2ba82273d9892bc649671297016f6cfdc4bdcbe3",
+    "model_b_multi_step": "fbd347d3e0d5cc1cae12bb38813e2038617b72504f9dd32d04c5c2eb0664bcaf"
+  }
+}

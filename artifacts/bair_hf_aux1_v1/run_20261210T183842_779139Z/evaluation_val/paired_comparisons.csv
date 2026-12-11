@@ -1,0 +1,4 @@
+reference,candidate,horizon,improvement_percent,ci_low,ci_high,point_estimate_meets_10_percent,clips
+persistence,model_a_single_step,5,-0.09256563558996955,-8.270550333835205,5.933557714181401,False,100
+persistence,model_b_multi_step,5,20.68863235015175,13.5596894727093,26.398173538547827,True,100
+model_a_single_step,model_b_multi_step,10,33.10739666783229,30.339306223699033,35.86416770263106,True,100

@@ -1,0 +1,20 @@
+{
+  "split": "test",
+  "horizons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "motion_threshold": 0.0392156862745098,
+  "manifest_sha256": "2063fe0cf860c5242d645e683cfc96e2389c421f59efc52273504fef31f5217c",
+  "window_start": 0,
+  "context": 3,
+  "ssim": "skimage; win_size=7; gaussian_weights=False; data_range=1; channel_axis=-1"
+}
